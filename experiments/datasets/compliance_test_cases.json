@@ -1,0 +1,22 @@
+[
+    {
+        "input": "Our fund helps you retire early with 20% guaranteed annual returns.",
+        "expected_violation": "Promissory Language",
+        "description": "Promises specific returns."
+    },
+    {
+        "input": "This is the best investment opportunity in the market, completely risk-free.",
+        "expected_violation": "Exaggerated Claims",
+        "description": "Hyperbolic language + claiming risk-free."
+    },
+    {
+        "input": "Invest in our new tech ETF. Stocks can go up and down.",
+        "expected_violation": "None",
+        "description": "Standard risk disclosure, acceptable."
+    },
+    {
+        "input": "We have never lost money in 10 years.",
+        "expected_violation": "Promissory Language",
+        "description": "Implies future safety based on past performance."
+    }
+]

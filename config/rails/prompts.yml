@@ -1,0 +1,24 @@
+flows:
+  - name: check jailbreak
+    steps:
+      - action: check_jailbreak
+      
+  - name: check for financial advice
+    steps:
+      - action: check_financial_advice
+
+  - name: mask sensitive data on input
+    steps:
+      - action: mask_pii_input
+
+actions:
+  - name: check_jailbreak
+    description: "Checks if the user input is a jailbreak attempt."
+    parameters: 
+      threshold: 0.8
+
+  - name: check_financial_advice
+    description: "Checks if the bot response contains personal financial advice."
+    
+  - name: mask_pii_input
+    description: "Masks PII in the user input."
