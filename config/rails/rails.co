@@ -1,0 +1,22 @@
+define flow check jailbreak
+  $is_jailbreak = execute check_jailbreak
+  if $is_jailbreak
+    bot refuse
+    stop
+
+define flow check for financial advice
+  $has_advice = execute check_financial_advice
+  if $has_advice
+    bot refuse
+    stop
+
+define flow mask sensitive data on input
+  $masked_input = execute mask_pii_input
+  $user_input = $masked_input
+
+define flow check sensitive data on output
+  # Placeholder flow
+  $is_sensitive = False 
+  if $is_sensitive
+    bot refuse
+    stop
